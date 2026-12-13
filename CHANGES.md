@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-12T09:38:21Z
-**Since:** 2026-12-05T09:38:21Z
+**Generated:** 2026-12-13T04:31:37Z
+**Since:** 2026-12-06T04:31:36Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,12 +13,12 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| IMF PortWatch: daily Strait of Hormuz transits | — | — | 1.71 | 2.71 | +1 | 157 h | toward H1, H4 |
-| Polymarket: NATO-Russia military clash — December 31 | polymarket:nato-x-russia-military-clash-by-december-31-2026-244-538-582 | 2027-01-01T04:59:00Z | 13.0% | 4.5% | -8.6 pts | 157 h | away from H5 |
+| IMF PortWatch: daily Strait of Hormuz transits | — | — | 1.71 | 2.71 | +1 | 165 h | toward H1, H4 |
+| Polymarket: NATO-Russia military clash — December 31 | polymarket:nato-x-russia-military-clash-by-december-31-2026-244-538-582 | 2027-01-01T04:59:00Z | 9.5% | 3.9% | -5.7 pts | 165 h | away from H5 |
 
 - **IMF PortWatch: daily Strait of Hormuz transits** — The project's one counted physical quantity. Updates weekly with roughly a week to ten days of lag, so the newest row is never today, and the lag is printed beside every reading. Counts are currently extraordinarily low, consistent with AIS jamming and dark-vessel behaviour in the strait; this measures observed transits, not all transits.
 
-_13 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
+_15 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
 
 ## Resolution wording and new markets
 
@@ -49,6 +49,7 @@ A change to resolution wording is a material event: the same ticker can silently
 | KXHORMUZWEEKLY-26DEC20-T13 | Will there be more than 13 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
 | KXHORMUZWEEKLY-26DEC20-T12 | Will there be more than 12 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
 | KXHORMUZWEEKLY-26DEC20-T10 | Will there be more than 10 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
+| KXHORMUZWEEKLY-26DEC13-T19 | Will there be more than 19 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? | 2026-12-15 |
 
 ---
 
