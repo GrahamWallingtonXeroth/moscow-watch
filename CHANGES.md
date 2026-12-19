@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-19T05:17:14Z
-**Since:** 2026-12-12T05:17:14Z
+**Generated:** 2026-12-19T12:15:09Z
+**Since:** 2026-12-12T12:15:09Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,8 +13,8 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| IMF PortWatch: daily Strait of Hormuz transits | — | — | 2.71 | 3.71 | +1 | 164 h | toward H1, H4 |
-| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 56.5% | 49.5% | -7.0 pts | 164 h | away from H1, H4 |
+| IMF PortWatch: daily Strait of Hormuz transits | — | — | 2.71 | 3.71 | +1 | 152 h | toward H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 56.5% | 49.5% | -7.0 pts | 152 h | away from H1, H4 |
 
 - **IMF PortWatch: daily Strait of Hormuz transits** — The project's one counted physical quantity. Updates weekly with roughly a week to ten days of lag, so the newest row is never today, and the lag is printed beside every reading. Counts are currently extraordinarily low, consistent with AIS jamming and dark-vessel behaviour in the strait; this measures observed transits, not all transits.
 
@@ -28,24 +28,6 @@ A change to resolution wording is a material event: the same ticker can silently
 
 | Ticker | Title | Closes |
 | --- | --- | --- |
-| KXHORMUZWEEKLY-26DEC20-T50 | Will there be more than 50 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T5 | Will there be more than 5 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T40 | Will there be more than 40 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T35 | Will there be more than 35 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T30 | Will there be more than 30 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T27 | Will there be more than 27 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T25 | Will there be more than 25 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T23 | Will there be more than 23 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T22 | Will there be more than 22 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T21 | Will there be more than 21 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T20 | Will there be more than 20 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T18 | Will there be more than 18 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T17 | Will there be more than 17 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T15 | Will there be more than 15 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T14 | Will there be more than 14 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T13 | Will there be more than 13 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T12 | Will there be more than 12 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
-| KXHORMUZWEEKLY-26DEC20-T10 | Will there be more than 10 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026? | 2026-12-22 |
 | KXHORMUZWEEKLY-26DEC13-T19 | Will there be more than 19 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? | 2026-12-15 |
 | KXHORMUZWEEKLY-26DEC27-T50 | Will there be more than 50 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
 | KXHORMUZWEEKLY-26DEC27-T5 | Will there be more than 5 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
