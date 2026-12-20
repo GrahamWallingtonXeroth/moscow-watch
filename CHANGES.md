@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-20T05:06:32Z
-**Since:** 2026-12-13T05:06:32Z
+**Generated:** 2026-12-20T12:22:54Z
+**Since:** 2026-12-13T12:22:54Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,14 +13,14 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| IMF PortWatch: daily Strait of Hormuz transits | — | — | 2.71 | 3.71 | +1 | 151 h | toward H1, H4 |
-| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 56.5% | 48.5% | -8.0 pts | 151 h | away from H1, H4 |
-| Polymarket: US obtains Iranian enriched uranium — December 31, 2027 | polymarket:us-obtains-iranian-enriched-uranium-by-december-31-2027 | 2028-01-01T04:59:00Z | 9.0% | 14.5% | +5.5 pts | 151 h | toward H1 |
+| IMF PortWatch: daily Strait of Hormuz transits | — | — | 2.71 | 3.71 | +1 | 159 h | toward H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 56.5% | 48.5% | -8.0 pts | 159 h | away from H1, H4 |
+| Polymarket: US obtains Iranian enriched uranium — December 31, 2027 | polymarket:us-obtains-iranian-enriched-uranium-by-december-31-2027 | 2028-01-01T04:59:00Z | 9.0% | 14.5% | +5.5 pts | 159 h | toward H1 |
 
 - **IMF PortWatch: daily Strait of Hormuz transits** — The project's one counted physical quantity. Updates weekly with roughly a week to ten days of lag, so the newest row is never today, and the lag is printed beside every reading. Counts are currently extraordinarily low, consistent with AIS jamming and dark-vessel behaviour in the strait; this measures observed transits, not all transits.
 - **Polymarket: US obtains Iranian enriched uranium** — The most direct market instrument for H1. A custody route through Moscow would not necessarily resolve this Yes, so read a rise as consistent-with rather than confirming.
 
-_17 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
+_18 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
 
 ## Resolution wording and new markets
 
