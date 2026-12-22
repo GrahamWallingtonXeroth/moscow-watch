@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-21T15:29:26Z
-**Since:** 2026-12-14T15:29:26Z
+**Generated:** 2026-12-22T00:40:30Z
+**Since:** 2026-12-15T00:40:30Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,12 +13,12 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 58.0% | 47.5% | -10.5 pts | 146 h | away from H1, H4 |
-| Polymarket: US gives Ukraine a formal security guarantee — December 31, 2027 | polymarket:us-agrees-to-give-ukraine-security-guarantee-by-december-31-2027 | 2028-01-01T04:59:00Z | 18.5% | 23.0% | +4.5 pts | 146 h | toward H5; away from H3 |
+| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 58.0% | 47.5% | -10.5 pts | 155 h | away from H1, H4 |
+| Polymarket: US gives Ukraine a formal security guarantee — December 31, 2027 | polymarket:us-agrees-to-give-ukraine-security-guarantee-by-december-31-2027 | 2028-01-01T04:59:00Z | 18.5% | 22.5% | +4.0 pts | 155 h | toward H5; away from H3 |
 
 - **Polymarket: US gives Ukraine a formal security guarantee** — One of the two market inputs to the US-posture axis of the discriminator map. A fall is relief toward Moscow.
 
-_16 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
+_17 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
 
 ## Resolution wording and new markets
 
