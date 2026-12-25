@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-25T13:53:06Z
-**Since:** 2026-12-18T13:53:06Z
+**Generated:** 2026-12-25T22:59:23Z
+**Since:** 2026-12-18T22:59:23Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,13 +13,10 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Polymarket: US-Iran Hormuz agreement — March 31, 2027 | polymarket:us-iran-hormuz-agreement-by-march-31-2027 | 2027-04-01T03:59:00Z | 26.0% | 16.0% | -10.0 pts | 160 h | away from H1, H4 |
-| Polymarket: US gives Ukraine a formal security guarantee — June 30, 2027 | polymarket:us-agrees-to-give-ukraine-security-guarantee-by-june-30-2027 | 2027-07-01T03:59:00Z | 19.0% | 10.5% | -8.5 pts | 160 h | toward H3; away from H5 |
-| Polymarket: US-Iran Hormuz agreement — June 30, 2027 | polymarket:us-iran-hormuz-agreement-by-june-30-2027 | 2027-07-01T03:59:00Z | 39.0% | 31.5% | -7.5 pts | 160 h | away from H1, H4 |
-| Russia-Iran engagement volume (reporting index) | — | — | 0.21 | 0.16 | -0.05 | 160 h | toward H3, H5; away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — March 31, 2027 | polymarket:us-iran-hormuz-agreement-by-march-31-2027 | 2027-04-01T03:59:00Z | 25.5% | 15.0% | -10.5 pts | 162 h | away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — June 30, 2027 | polymarket:us-iran-hormuz-agreement-by-june-30-2027 | 2027-07-01T03:59:00Z | 39.0% | 30.5% | -8.5 pts | 162 h | away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 49.5% | 44.0% | -5.5 pts | 162 h | away from H1, H4 |
 
-- **Polymarket: US gives Ukraine a formal security guarantee** — One of the two market inputs to the US-posture axis of the discriminator map. A fall is relief toward Moscow.
-- **Russia-Iran engagement volume (reporting index)** — Counts REPORTING VOLUME from a news index - GDELT DOC 2.0 in timelinevol mode - and not contacts. It is a proxy for diplomatic tempo rather than a count of contacts: the value is the share of monitored world coverage matching the query, averaged over the fortnight. Only the DIRECTION of change against the pre-25-August baseline is meaningful; the level carries no meaning on its own. A GDELT hit still cannot attest a claim, because counting volume and attesting a claim are different operations, so nothing here promotes anything. The directly collected contact counter runs alongside it and is the auditable one.
 
 _15 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
 
@@ -31,24 +28,24 @@ A change to resolution wording is a material event: the same ticker can silently
 
 | Ticker | Title | Closes |
 | --- | --- | --- |
-| KXHORMUZWEEKLY-26DEC27-T50 | Will there be more than 50 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T5 | Will there be more than 5 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T40 | Will there be more than 40 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T35 | Will there be more than 35 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T30 | Will there be more than 30 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T27 | Will there be more than 27 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T25 | Will there be more than 25 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T23 | Will there be more than 23 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T22 | Will there be more than 22 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T21 | Will there be more than 21 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T20 | Will there be more than 20 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T18 | Will there be more than 18 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T17 | Will there be more than 17 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T15 | Will there be more than 15 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T14 | Will there be more than 14 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T13 | Will there be more than 13 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T12 | Will there be more than 12 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
-| KXHORMUZWEEKLY-26DEC27-T10 | Will there be more than 10 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026? | 2026-12-29 |
+| KXHORMUZWEEKLY-27JAN03-T50 | Will there be more than 50 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T5 | Will there be more than 5 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T40 | Will there be more than 40 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T35 | Will there be more than 35 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T30 | Will there be more than 30 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T27 | Will there be more than 27 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T25 | Will there be more than 25 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T23 | Will there be more than 23 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T22 | Will there be more than 22 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T21 | Will there be more than 21 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T20 | Will there be more than 20 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T18 | Will there be more than 18 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T17 | Will there be more than 17 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T15 | Will there be more than 15 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T14 | Will there be more than 14 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T13 | Will there be more than 13 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T12 | Will there be more than 12 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
+| KXHORMUZWEEKLY-27JAN03-T10 | Will there be more than 10 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027? | 2027-01-05 |
 
 ---
 
