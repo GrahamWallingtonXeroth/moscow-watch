@@ -2,7 +2,7 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-26T05:57:46Z
+**Generated:** 2026-12-26T13:09:57Z
 
 This page lists what was collected, from where, and when each thing becomes decidable. **It contains no verdict, no score and no ranking**, by design. Which hypothesis the evidence favours is a judgement, and judgements belong in the article with a name attached.
 
@@ -57,20 +57,20 @@ Dated, source-labelled status for individual falsifier components is recorded in
 
 | Indicator | Value | Collected | Resolves | Bears on |
 | --- | ---: | --- | --- | --- |
-| [Polymarket: NATO-Russia military clash](https://polymarket.com/event/nato-x-russia-military-clash-in-2025) | 4.7% (December 31 leg) | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H5 ↑ |
-| [Polymarket: Russia-Ukraine ceasefire term structure](https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by) | resolved NO | 2026-12-26T05:56 | 2026-06-01T03:59:00Z | H2 ↑, H3 ↑ |
-| [Polymarket: US gives Ukraine a formal security guarantee](https://polymarket.com/event/us-agrees-to-give-ukraine-security-guarantee-by-december-31) | 1.9% (December 31, 2026 leg) | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H3 ↓, H5 ↑ |
-| [Polymarket: US obtains Iranian enriched uranium](https://polymarket.com/event/us-obtains-iranian-enriched-uranium-by) | 0.4% (December 31, 2026 leg) | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H1 ↑ |
-| [Polymarket: US-Iran Hormuz agreement](https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575) | 0.4% (December 31, 2026 leg) | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H4 ↑, H1 ↑ |
-| [Polymarket: US-Iran ceasefire continues](https://polymarket.com/event/us-ceasefire-against-iran-continues-throughptptpt) | resolved NO | 2026-12-26T05:56 | 2026-09-30T20:29:00Z | H1 ↑, H4 ↑ |
-| [Polymarket: US-Russia military clash](https://polymarket.com/event/us-x-russia-military-clash-by) | 0.4% (December 31, 2026 leg) | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H5 ↑ |
-| [Polymarket: final US-Iran nuclear deal](https://polymarket.com/event/us-iran-final-nuclear-deal-by-20260621201254412) | 0.2% (December 31 leg) | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H1 ↑, H4 ↑ |
+| [Polymarket: NATO-Russia military clash](https://polymarket.com/event/nato-x-russia-military-clash-in-2025) | 5.0% (December 31 leg) | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H5 ↑ |
+| [Polymarket: Russia-Ukraine ceasefire term structure](https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by) | resolved NO | 2026-12-26T13:08 | 2026-06-01T03:59:00Z | H2 ↑, H3 ↑ |
+| [Polymarket: US gives Ukraine a formal security guarantee](https://polymarket.com/event/us-agrees-to-give-ukraine-security-guarantee-by-december-31) | 2.0% (December 31, 2026 leg) | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H3 ↓, H5 ↑ |
+| [Polymarket: US obtains Iranian enriched uranium](https://polymarket.com/event/us-obtains-iranian-enriched-uranium-by) | 0.4% (December 31, 2026 leg) | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H1 ↑ |
+| [Polymarket: US-Iran Hormuz agreement](https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575) | 0.4% (December 31, 2026 leg) | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H4 ↑, H1 ↑ |
+| [Polymarket: US-Iran ceasefire continues](https://polymarket.com/event/us-ceasefire-against-iran-continues-throughptptpt) | resolved NO | 2026-12-26T13:08 | 2026-09-30T20:29:00Z | H1 ↑, H4 ↑ |
+| [Polymarket: US-Russia military clash](https://polymarket.com/event/us-x-russia-military-clash-by) | 0.4% (December 31, 2026 leg) | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H5 ↑ |
+| [Polymarket: final US-Iran nuclear deal](https://polymarket.com/event/us-iran-final-nuclear-deal-by-20260621201254412) | 0.2% (December 31 leg) | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H1 ↑, H4 ↑ |
 
-- **Polymarket: NATO-Russia military clash** — 1 open legs — 2027-01-01: 4.7%, book 4.4–4.9¢, volume $4,651,396
+- **Polymarket: NATO-Russia military clash** — 1 open legs — 2027-01-01: 5.0%, book 4.7–5.2¢, volume $4,665,042
 - **Polymarket: Russia-Ukraine ceasefire term structure** — No tradable legs remain; exact contract polymarket:russia-x-ukraine-ceasefire-agreement-by-may-31-2026 is resolved NO. Terminal market state is not a source-health failure.
-- **Polymarket: US gives Ukraine a formal security guarantee** — 3 open legs — 2027-01-01: 1.9%, book 1.0–2.8¢, volume $75,982; 2027-07-01: 11.0%, book 10.0–12.0¢, volume $1,260; 2028-01-01: 24.5%, book 23.0–26.0¢, volume $1,331
+- **Polymarket: US gives Ukraine a formal security guarantee** — 3 open legs — 2027-01-01: 2.0%, book 1.1–2.9¢, volume $75,983; 2027-07-01: 11.0%, book 10.0–12.0¢, volume $1,260; 2028-01-01: 24.5%, book 23.0–26.0¢, volume $1,336
 - **Polymarket: US obtains Iranian enriched uranium** — 3 open legs — 2027-01-01: 0.4%, book 0.2–0.6¢, volume $2,738,264; 2027-04-01: 3.5%, book 2.9–4.0¢, volume $7,945; 2028-01-01: 13.0%, book 12.0–14.0¢, volume $5,030
-- **Polymarket: US-Iran Hormuz agreement** — 5 open legs — 2027-01-01: 0.4%, book 0.3–0.4¢, volume $1,075,812; 2027-02-01: 5.5%, book 5.0–6.0¢, volume $52,514; 2027-04-01: 15.0%, book 14.0–16.0¢, volume $21,840; 2027-07-01: 30.0%, book 29.0–31.0¢, volume $17,052; 2028-01-01: 44.0%, book 43.0–45.0¢, volume $21,331
+- **Polymarket: US-Iran Hormuz agreement** — 5 open legs — 2027-01-01: 0.4%, book 0.3–0.4¢, volume $1,075,812; 2027-02-01: 5.0%, book 4.0–6.0¢, volume $52,514; 2027-04-01: 14.5%, book 14.0–15.0¢, volume $21,952; 2027-07-01: 30.0%, book 29.0–31.0¢, volume $17,052; 2028-01-01: 44.0%, book 43.0–45.0¢, volume $21,331
 - **Polymarket: US-Iran ceasefire continues** — No tradable legs remain; exact contract polymarket:us-x-iran-ceasefire-continues-through-september-30 is resolved NO. Terminal market state is not a source-health failure.
 - **Polymarket: US-Russia military clash** — 1 open legs — 2027-01-01: 0.4%, book 0.3–0.4¢, volume $1,092,192
 - **Polymarket: final US-Iran nuclear deal** — 1 open legs — 2027-01-01: 0.2%, book 0.2–0.3¢, volume $5,310,137
@@ -79,28 +79,28 @@ Dated, source-labelled status for individual falsifier components is recorded in
 
 | Indicator | Value | Collected | Resolves | Bears on |
 | --- | ---: | --- | --- | --- |
-| Kalshi: House Russia sanctions legislation | unavailable — series has no open or identifiable terminal markets | 2026-12-26T05:56 | — | H5 ↑, H3 ↓ |
-| [Kalshi: Kash Patel travels to Russia](https://kalshi.com/markets/KXKASHRUSSIA-26JUL27-JAN01) | resolved YES | 2026-12-26T05:56 | 2026-12-09T17:39:12Z | H6 ↑ |
-| [Kalshi: Putin-Trump meeting location](https://kalshi.com/markets/KXPUTINDJTLOCATION-29B-VNM) | 14.0% | 2026-12-26T05:56 | 2029-01-01T04:59:00Z | H2 ↑ |
-| [Kalshi: Strait of Hormuz traffic normalisation](https://kalshi.com/markets/KXHORMUZNORM-26MAR17-B270101) | 0.2% | 2026-12-26T05:56 | 2027-01-05T14:59:00Z | H1 ↑, H4 ↑ |
-| [Kalshi: US-Iran nuclear agreement](https://kalshi.com/markets/KXUSAIRANAGREEMENT-27) | 0.4% | 2026-12-26T05:56 | 2027-01-01T15:00:00Z | H1 ↑, H4 ↑ |
-| Kalshi: Witkoff travels to Russia | unavailable — series has no open or identifiable terminal markets | 2026-12-26T05:56 | — | H2 ↑ |
-| [Kalshi: Zelensky-Putin meeting](https://kalshi.com/markets/KXZELENSKYPUTIN-29-27) | 0.8% | 2026-12-26T05:56 | 2027-01-01T04:59:00Z | H2 ↑ |
-| Kalshi: new US sanctions on Russia | unavailable — series has no open or identifiable terminal markets | 2026-12-26T05:56 | — | H5 ↑, H3 ↓ |
-| [Kalshi: weekly Strait of Hormuz traffic](https://kalshi.com/markets/KXHORMUZWEEKLY-26DEC27-T50) | 1.0% | 2026-12-26T05:56 | 2026-12-29T15:00:00Z | H1 ↑, H4 ↑ |
+| Kalshi: House Russia sanctions legislation | unavailable — series has no open or identifiable terminal markets | 2026-12-26T13:08 | — | H5 ↑, H3 ↓ |
+| [Kalshi: Kash Patel travels to Russia](https://kalshi.com/markets/KXKASHRUSSIA-26JUL27-JAN01) | resolved YES | 2026-12-26T13:08 | 2026-12-09T17:39:12Z | H6 ↑ |
+| [Kalshi: Putin-Trump meeting location](https://kalshi.com/markets/KXPUTINDJTLOCATION-29B-VNM) | 14.0% | 2026-12-26T13:08 | 2029-01-01T04:59:00Z | H2 ↑ |
+| [Kalshi: Strait of Hormuz traffic normalisation](https://kalshi.com/markets/KXHORMUZNORM-26MAR17-B270101) | 0.3% | 2026-12-26T13:08 | 2027-01-05T14:59:00Z | H1 ↑, H4 ↑ |
+| [Kalshi: US-Iran nuclear agreement](https://kalshi.com/markets/KXUSAIRANAGREEMENT-27) | 0.4% | 2026-12-26T13:08 | 2027-01-01T15:00:00Z | H1 ↑, H4 ↑ |
+| Kalshi: Witkoff travels to Russia | unavailable — series has no open or identifiable terminal markets | 2026-12-26T13:08 | — | H2 ↑ |
+| [Kalshi: Zelensky-Putin meeting](https://kalshi.com/markets/KXZELENSKYPUTIN-29-27) | 1.0% | 2026-12-26T13:08 | 2027-01-01T04:59:00Z | H2 ↑ |
+| Kalshi: new US sanctions on Russia | unavailable — series has no open or identifiable terminal markets | 2026-12-26T13:08 | — | H5 ↑, H3 ↓ |
+| [Kalshi: weekly Strait of Hormuz traffic](https://kalshi.com/markets/KXHORMUZWEEKLY-26DEC27-T50) | 1.0% | 2026-12-26T13:08 | 2026-12-29T15:00:00Z | H1 ↑, H4 ↑ |
 
 - **Kalshi: Kash Patel travels to Russia** — Exact contract KXKASHRUSSIA-26JUL27-JAN01 is finalized; settles on The Guardian <https://www.theguardian.com>, Federal Bureau of Investigation <https://www.fbi.gov/>, Fox News <https://www.foxnews.com/>, official social media accounts of Kash Patel or their official representatives <https://x.com/FBIDirectorKash>, Semafor <https://www.semafor.com/>, The Information <https://www.theinformation.com/>, CNBC <https://www.cnbc.com>, the Associated Press <https://apnews.com/>, The Wall Street Journal <https://www.wsj.com/>, CNN <https://www.cnn.com>, Politico <https://www.politico.com>, MSNBC <https://www.msnbc.com>, The Washington Post <https://www.washingtonpost.com/>, Reuters <https://www.reuters.com>, local news outlets with verifiable mastheads in Russia <https://kalshi.com/>, official government sources of Russia <https://en.kremlin.ru/>, The New York Times <https://www.nytimes.com>, Bloomberg News <https://www.bloomberg.com/news>, Axios <https://www.axios.com/>, ABC <https://abcnews.go.com/>, CBS <https://www.cbsnews.com/>, NBC <https://www.nbcnews.com/>, BBC <https://www.bbc.co.uk>. Terminal market state is not a source-health failure.
 - **Kalshi: Putin-Trump meeting location** — 13 open markets; front leg KXPUTINDJTLOCATION-29B-VNM, open interest 369, settles on the New York Times <https://www.nytimes.com>, Associated Press <https://apnews.com>, Bloomberg <https://www.bloomberg.com>, Reuters <https://www.reuters.com>, CBS <https://www.cbsnews.com/>
-- **Kalshi: Strait of Hormuz traffic normalisation** — 15 open markets; front leg KXHORMUZNORM-26MAR17-B270101, open interest 1,256,751, settles on IMF PortWatch <https://portwatch.imf.org/pages/chokepoint6>
+- **Kalshi: Strait of Hormuz traffic normalisation** — 15 open markets; front leg KXHORMUZNORM-26MAR17-B270101, open interest 1,248,167, settles on IMF PortWatch <https://portwatch.imf.org/pages/chokepoint6>
 - **Kalshi: US-Iran nuclear agreement** — 7 open markets; front leg KXUSAIRANAGREEMENT-27, open interest 627,160, settles on The New York Times <https://www.nytimes.com/>, the Associated Press <https://apnews.com/>, Reuters <https://www.reuters.com/>, Axios <https://www.axios.com/>, Politico <https://www.politico.com/>, Semafor <https://www.semafor.com/>, The Information <https://www.theinformation.com/>, The Washington Post <https://www.washingtonpost.com/>, The Wall Street Journal <https://www.wsj.com/>, ABC <https://abcnews.go.com/>, CBS <https://www.cbsnews.com/>, CNN <https://www.cnn.com/>, Fox News <https://www.foxnews.com/>, MSNBC <https://www.msnbc.com/>, Bloomberg News <https://www.bloomberg.com/news>, NBC <https://www.nbcnews.com/>
-- **Kalshi: Zelensky-Putin meeting** — 5 open markets; front leg KXZELENSKYPUTIN-29-27, open interest 65,548, settles on President of Ukraine <https://www.president.gov.ua/en>, President of Russia <https://en.kremlin.ru/>, official press release distribution services <https://www.prnewswire.com/>, The New York Times <https://www.nytimes.com/>, the Associated Press <https://apnews.com/>, Bloomberg News <https://www.bloomberg.com/news>, Reuters <https://www.reuters.com>, Axios <https://www.axios.com/>, Politico <https://www.politico.com>, Semafor <https://www.semafor.com/>, The Information <https://www.theinformation.com/>, The Washington Post <https://www.washingtonpost.com/>, The Wall Street Journal <https://www.wsj.com/>, ABC <https://abcnews.go.com/>, CBS <https://www.cbsnews.com/>, CNN <https://www.cnn.com>, Fox News <https://www.foxnews.com/>, MSNBC <https://www.msnbc.com/>, NBC <https://www.nbcnews.com/>, official social media accounts verified by the platform <https://kalshi.com/>, official readouts from relevant governments or organizations <https://kalshi.com/>, photographic or video evidence from accredited media organizations <https://kalshi.com/>
+- **Kalshi: Zelensky-Putin meeting** — 5 open markets; front leg KXZELENSKYPUTIN-29-27, open interest 65,530, settles on President of Ukraine <https://www.president.gov.ua/en>, President of Russia <https://en.kremlin.ru/>, official press release distribution services <https://www.prnewswire.com/>, The New York Times <https://www.nytimes.com/>, the Associated Press <https://apnews.com/>, Bloomberg News <https://www.bloomberg.com/news>, Reuters <https://www.reuters.com>, Axios <https://www.axios.com/>, Politico <https://www.politico.com>, Semafor <https://www.semafor.com/>, The Information <https://www.theinformation.com/>, The Washington Post <https://www.washingtonpost.com/>, The Wall Street Journal <https://www.wsj.com/>, ABC <https://abcnews.go.com/>, CBS <https://www.cbsnews.com/>, CNN <https://www.cnn.com>, Fox News <https://www.foxnews.com/>, MSNBC <https://www.msnbc.com/>, NBC <https://www.nbcnews.com/>, official social media accounts verified by the platform <https://kalshi.com/>, official readouts from relevant governments or organizations <https://kalshi.com/>, photographic or video evidence from accredited media organizations <https://kalshi.com/>
 - **Kalshi: weekly Strait of Hormuz traffic** — 36 open markets; front leg KXHORMUZWEEKLY-26DEC27-T50, open interest 2,761, settles on IMF PortWatch <https://portwatch.imf.org/pages/chokepoint6>
 
 ### IMF PortWatch (counted quantity)
 
 | Indicator | Value | Collected | Resolves | Bears on |
 | --- | ---: | --- | --- | --- |
-| [IMF PortWatch: daily Strait of Hormuz transits](https://portwatch.imf.org/) | 3.7 ships/day (7-day mean) | 2026-12-26T05:56 | — | H1 ↑, H4 ↑ |
+| [IMF PortWatch: daily Strait of Hormuz transits](https://portwatch.imf.org/) | 3.7 ships/day (7-day mean) | 2026-12-26T13:08 | — | H1 ↑, H4 ↑ |
 
 - **IMF PortWatch: daily Strait of Hormuz transits** — newest observation 2026-12-20, 6 days ago — this feed lags by roughly a week, so it is never today; counts are observed transits, not all transits
 
@@ -108,7 +108,7 @@ Dated, source-labelled status for individual falsifier components is recorded in
 
 | Indicator | Value | Collected | Resolves | Bears on |
 | --- | ---: | --- | --- | --- |
-| Reported senior Russia-Iran diplomatic contacts per fortnight | 1 reported contact this fortnight | 2026-12-26T05:56 | — | H4 ↑, H1 ↑, H3 ↓, H5 ↓ |
+| Reported senior Russia-Iran diplomatic contacts per fortnight | 1 reported contact this fortnight | 2026-12-26T13:08 | — | H4 ↑, H1 ↑, H3 ↓, H5 ↓ |
 
 - **Reported senior Russia-Iran diplomatic contacts per fortnight** — direction vs pre-2026-08-25 baseline: insufficient data; baseline None per fortnight over 0 fortnights; counts REPORTED contacts only, so this is a floor and never a total
 
@@ -116,7 +116,7 @@ Dated, source-labelled status for individual falsifier components is recorded in
 
 | Indicator | Value | Collected | Resolves | Bears on |
 | --- | ---: | --- | --- | --- |
-| Russia-Iran engagement volume (reporting index) | 0.1607% of monitored coverage | 2026-12-26T05:56 | — | H4 ↑, H1 ↑, H3 ↓, H5 ↓ |
+| Russia-Iran engagement volume (reporting index) | 0.1607% of monitored coverage | 2026-12-26T13:08 | — | H4 ↑, H1 ↑, H3 ↓, H5 ↓ |
 
 - **Russia-Iran engagement volume (reporting index)** — direction vs baseline: down; 8 of 14 unique days observed in the current fortnight; baseline 0.3938% over 15 fortnights before 2026-08-25; this is REPORTING VOLUME from a news index, not a count of contacts, and it attests no claim
 
@@ -136,19 +136,19 @@ Dated, source-labelled status for individual falsifier components is recorded in
 
 | Layer | Healthy | Last success |
 | --- | --- | --- |
-| Polymarket | 8 of 8 | 2026-12-26T05:56:16Z |
-| Kalshi | 6 of 9 | 2026-12-26T05:56:16Z |
-| IMF PortWatch | 1 of 1 | 2026-12-26T05:56:16Z |
-| Independent reporting | 4 of 4 | 2026-12-26T05:56:16Z |
-| Primary records | 3 of 7, 4 disabled | 2026-12-26T05:56:16Z |
+| Polymarket | 8 of 8 | 2026-12-26T13:08:38Z |
+| Kalshi | 6 of 9 | 2026-12-26T13:08:38Z |
+| IMF PortWatch | 1 of 1 | 2026-12-26T13:08:38Z |
+| Independent reporting | 4 of 4 | 2026-12-26T13:08:38Z |
+| Primary records | 3 of 7, 4 disabled | 2026-12-26T13:08:38Z |
 | Analytical references (links only) | 0 of 1 | 2026-10-23T17:10:10Z |
-| Discovery (GDELT, never promotes a claim) | 1 of 2 | 2026-12-26T05:56:16Z |
+| Discovery (GDELT, never promotes a claim) | 1 of 2 | 2026-12-26T13:08:38Z |
 | GDELT reporting index (volume only) | 0 of 1 | 2026-12-24T13:56:31Z |
 
 | Source | Status | Detail |
 | --- | --- | --- |
 | ISW Russian Offensive Campaign Assessment | failed | understandingwar.org/sitemap_index.xml returned HTTP 403 |
-| Russia, Ukraine and NATO theatre | failed | api.gdeltproject.org/api/v2/doc/doc returned HTTP 429 |
+| Russia, Iran and Hormuz theatre | failed | api.gdeltproject.org/api/v2/doc/doc returned HTTP 429 |
 | Russia-Iran engagement volume (reporting index) | failed | api.gdeltproject.org/api/v2/doc/doc returned HTTP 429 |
 | Kalshi: House Russia sanctions legislation | failed | series has no open or identifiable terminal markets |
 | Kalshi: new US sanctions on Russia | failed | series has no open or identifiable terminal markets |
