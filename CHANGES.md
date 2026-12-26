@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-25T22:59:23Z
-**Since:** 2026-12-18T22:59:23Z
+**Generated:** 2026-12-26T05:57:47Z
+**Since:** 2026-12-19T05:57:46Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,8 +13,8 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Polymarket: US-Iran Hormuz agreement — March 31, 2027 | polymarket:us-iran-hormuz-agreement-by-march-31-2027 | 2027-04-01T03:59:00Z | 25.5% | 15.0% | -10.5 pts | 162 h | away from H1, H4 |
-| Polymarket: US-Iran Hormuz agreement — June 30, 2027 | polymarket:us-iran-hormuz-agreement-by-june-30-2027 | 2027-07-01T03:59:00Z | 39.0% | 30.5% | -8.5 pts | 162 h | away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — March 31, 2027 | polymarket:us-iran-hormuz-agreement-by-march-31-2027 | 2027-04-01T03:59:00Z | 24.5% | 15.0% | -9.5 pts | 162 h | away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — June 30, 2027 | polymarket:us-iran-hormuz-agreement-by-june-30-2027 | 2027-07-01T03:59:00Z | 38.5% | 30.0% | -8.5 pts | 162 h | away from H1, H4 |
 | Polymarket: US-Iran Hormuz agreement — December 31, 2027 | polymarket:us-iran-hormuz-agreement-by-december-31-2027 | 2028-01-01T04:59:00Z | 49.5% | 44.0% | -5.5 pts | 162 h | away from H1, H4 |
 
 
