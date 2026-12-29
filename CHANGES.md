@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-29T07:13:22Z
-**Since:** 2026-12-22T07:13:21Z
+**Generated:** 2026-12-29T20:01:34Z
+**Since:** 2026-12-22T20:01:34Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,11 +13,13 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Polymarket: US-Iran Hormuz agreement — March 31, 2027 | polymarket:us-iran-hormuz-agreement-by-march-31-2027 | 2027-04-01T03:59:00Z | 21.0% | 14.0% | -7.0 pts | 161 h | away from H1, H4 |
-| Polymarket: US-Iran Hormuz agreement — June 30, 2027 | polymarket:us-iran-hormuz-agreement-by-june-30-2027 | 2027-07-01T03:59:00Z | 36.0% | 30.0% | -6.0 pts | 161 h | away from H1, H4 |
+| IMF PortWatch: daily Strait of Hormuz transits | — | — | 3.71 | 2.43 | -1.29 | 165 h | away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — March 31, 2027 | polymarket:us-iran-hormuz-agreement-by-march-31-2027 | 2027-04-01T03:59:00Z | 21.0% | 14.0% | -7.0 pts | 165 h | away from H1, H4 |
+| Polymarket: US-Iran Hormuz agreement — June 30, 2027 | polymarket:us-iran-hormuz-agreement-by-june-30-2027 | 2027-07-01T03:59:00Z | 35.5% | 30.0% | -5.5 pts | 165 h | away from H1, H4 |
 
+- **IMF PortWatch: daily Strait of Hormuz transits** — The project's one counted physical quantity. Updates weekly with roughly a week to ten days of lag, so the newest row is never today, and the lag is printed beside every reading. Counts are currently extraordinarily low, consistent with AIS jamming and dark-vessel behaviour in the strait; this measures observed transits, not all transits.
 
-_15 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
+_14 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
 
 ## Resolution wording and new markets
 
