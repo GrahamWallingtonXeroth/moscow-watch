@@ -2,8 +2,8 @@
 
 _Generated. Do not edit by hand._
 
-**Generated:** 2026-12-30T19:36:46Z
-**Since:** 2026-12-23T19:36:45Z
+**Generated:** 2026-12-31T06:28:11Z
+**Since:** 2026-12-24T06:28:11Z
 
 Everything below cleared two thresholds fixed in advance: a minimum observation window of 6 hours, and the indicator's own `material_move`. Smaller or faster wobbles are not reported, because they are noise and reporting them as news is how a tracker loses its reader.
 
@@ -13,15 +13,16 @@ A move is not evidence for a hypothesis. It is a change in a number that would *
 
 | Indicator / leg | Exact contract ID | Deadline (UTC) | Then | Now | Move | Window | Points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| IMF PortWatch: daily Strait of Hormuz transits | — | — | 3.71 | 2.43 | -1.29 | 165 h | away from H1, H4 |
-| Russia-Iran engagement volume (reporting index) | — | — | 0.17 | 0.7 | +0.54 | 165 h | toward H1, H4; away from H3, H5 |
-| Polymarket: US gives Ukraine a formal security guarantee — December 31, 2027 | polymarket:us-agrees-to-give-ukraine-security-guarantee-by-december-31-2027 | 2028-01-01T04:59:00Z | 18.0% | 25.5% | +7.5 pts | 165 h | toward H5; away from H3 |
+| IMF PortWatch: daily Strait of Hormuz transits | — | — | 3.71 | 2.43 | -1.29 | 160 h | away from H1, H4 |
+| Russia-Iran engagement volume (reporting index) | — | — | 0.16 | 0.7 | +0.54 | 160 h | toward H1, H4; away from H3, H5 |
+| Polymarket: US gives Ukraine a formal security guarantee — December 31, 2027 | polymarket:us-agrees-to-give-ukraine-security-guarantee-by-december-31-2027 | 2028-01-01T04:59:00Z | 18.0% | 23.5% | +5.5 pts | 160 h | toward H5; away from H3 |
+| Polymarket: US gives Ukraine a formal security guarantee — June 30, 2027 | polymarket:us-agrees-to-give-ukraine-security-guarantee-by-june-30-2027 | 2027-07-01T03:59:00Z | 11.5% | 16.0% | +4.5 pts | 160 h | toward H5; away from H3 |
 
 - **IMF PortWatch: daily Strait of Hormuz transits** — The project's one counted physical quantity. Updates weekly with roughly a week to ten days of lag, so the newest row is never today, and the lag is printed beside every reading. Counts are currently extraordinarily low, consistent with AIS jamming and dark-vessel behaviour in the strait; this measures observed transits, not all transits.
 - **Polymarket: US gives Ukraine a formal security guarantee** — One of the two market inputs to the US-posture axis of the discriminator map. A fall is relief toward Moscow.
 - **Russia-Iran engagement volume (reporting index)** — Counts REPORTING VOLUME from a news index - GDELT DOC 2.0 in timelinevol mode - and not contacts. It is a proxy for diplomatic tempo rather than a count of contacts: the value is the share of monitored world coverage matching the query, averaged over the fortnight. Only the DIRECTION of change against the pre-25-August baseline is meaningful; the level carries no meaning on its own. A GDELT hit still cannot attest a claim, because counting volume and attesting a claim are different operations, so nothing here promotes anything. The directly collected contact counter runs alongside it and is the auditable one.
 
-_14 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
+_13 smaller move(s) were observed and deliberately not reported, having failed the window or threshold test._
 
 ## Resolution wording and new markets
 
